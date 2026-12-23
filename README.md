@@ -13,7 +13,7 @@ A working multi-agent system that monitors a simulated production line, predicts
 
 Built for the *Internship Technical Challenge: Building an Agentic AI Orchestration System using NVIDIA Infrastructure & Omniverse*.
 
-**Demo video:** [`docs/demo_walkthrough.mp4`](docs/demo_walkthrough.mp4) (2 min 10 s)
+**Demo video:** [[`docs/demo_walkthrough.mp4`](docs/demo_walkthrough.mp4)](https://github.com/the-arjun-thakur/agentic-smart-factory/blob/main/demo_walkthrough.mp4) (2 min 10 s)
 
 ![Dashboard](docs/dashboard_screenshot.png)
 
